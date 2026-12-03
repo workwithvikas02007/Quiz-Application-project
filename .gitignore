@@ -1,0 +1,15 @@
+
+# Executable files
+quiz
+quiz.exe
+*.out
+
+# Object files
+*.o
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
